@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TRACK COUTURE ORDER - Maison Auraé Haute Couture</title>
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              luxury: {
+                cream: '#fdfbf7',
+                beige: '#f5f0eb',
+                ivory: '#FAF9F6',
+                nude: '#eae0d5',
+                champagne: '#e3d5ca',
+                gold: '#c5a880',
+                charcoal: '#1c1c1c',
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Montserrat"', '"Inter"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet Overlay -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.294.0"></script>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#1C1C1C] min-h-screen flex flex-col antialiased selection:bg-[#C5A880] selection:text-white">
+    
+    <!-- Unified global header placeholder -->
+    <div id="global-header"></div>
+
+    <!-- MAIN TRACKER BODY CONTENT -->
+    <main class="flex-grow py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        
+        <!-- BREADCRUMB HOOK BACK -->
+        <div class="flex items-center gap-4 mb-12 pb-6 border-b border-stone-200">
+          <a href="index.html" class="inline-flex items-center gap-2 text-[10px] tracking-widest text-[#C5A880] hover:text-[#1C1C1C] uppercase transition-colors font-medium">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> TO MAIN HOMEPAGE
+          </a>
+          <span class="text-stone-300">|</span>
+          <span class="text-[10px] tracking-widest text-stone-400 uppercase font-mono">SHIPMENT DEPARTS DISPATCH REGISTRY</span>
+        </div>
+
+        <!-- KEY CASE RENDERING WRAPPERS -->
+        <div>
+          <!-- CASE 1: ORDER IS LOGGED AND RENDERS TIMELINE progress (populated in script.js by initTrackOrderPage()) -->
+          <div id="active-tracker-box" class="animate-fade-in-up">
+            <!-- Dynamic Injection from script.js -->
+          </div>
+
+          <!-- CASE 2: EMPTY BLANK STATE RESOLVER INPUT (searches custom ID) -->
+          <div id="tracker-fallback-empty" class="hidden max-w-xl mx-auto bg-white border border-[#DECABE]/30 p-8 sm:p-10 text-center flex flex-col items-center gap-6 shadow-sm animate-fade-in-up">
+            <div class="w-16 h-16 bg-[#FAF7F2] border border-[#DECABE]/20 rounded-full flex items-center justify-center text-[#C5A880]">
+              <i data-lucide="compass" class="w-7 h-7 stroke-[1.1]"></i>
+            </div>
+            
+            <div>
+              <h2 class="font-serif-luxury text-2xl uppercase tracking-widest text-[#1C1C1C] leading-tight">TRACK COUTURE PARCEL</h2>
+              <p class="text-xs font-light text-stone-500 leading-relaxed mt-2 uppercase tracking-wide">Enter your custom atelier order ID reference number (look at your checkout success codes) to resolve shipment timestamps instantly.</p>
+            </div>
+
+            <!-- Tracker Form -->
+            <div class="w-full space-y-3.5">
+              <div class="flex flex-col gap-1 text-left">
+                <label class="text-[9px] font-mono tracking-widest text-stone-400 uppercase font-semibold">ORDER ID REFERENCE NUMBER *</label>
+                <input type="text" id="tracker-custom-id-input" placeholder="E.g. AO-882210" class="w-full border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3.5 text-xs tracking-wider uppercase rounded-none focus:outline-none">
+              </div>
+
+              <button onclick="trackCustomId()" class="w-full bg-[#1C1C1C] hover:bg-black text-[#FAF7F2] h-14 tracking-widest text-xs font-semibold uppercase transition-colors shadow-md">
+                RESOLVE COUTURE SHIPMENT LOG
+              </button>
+            </div>
+
+            <div class="w-full pt-4 border-t border-stone-150">
+              <p class="text-[9px] tracking-wider text-stone-450 uppercase">NEED PRIVATE CONCIERGE HELP ADVISING? <a href="contact.html" class="underline text-amber-900 ml-1">COMMUNICATE DIRECTLY</a></p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Unified global footer placeholder -->
+    <div id="global-footer"></div>
+
+    <!-- Core interactive javascript engine -->
+    <script src="script.js" defer></script>
+  </body>
+</html>

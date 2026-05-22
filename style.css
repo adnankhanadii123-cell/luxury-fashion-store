@@ -1,0 +1,204 @@
+/* Google Fonts - Playfair Display (Luxury Editorial Serif) and Montserrat (High-End Clean Sans-Serif) */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap');
+
+:root {
+  --color-cream: #FAF7F2;
+  --color-beige: #F4EFE6;
+  --color-ivory: #FCFCF9;
+  --color-nude: #E6DCCE;
+  --color-champagne: #DECABE;
+  --color-gold: #C5A880;
+  --color-charcoal: #1C1C1C;
+  --color-charcoal-light: #3E3E3E;
+}
+
+/* Base Styles */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Global Responsive and Centered Images */
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif-luxury {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: -0.01em;
+}
+
+/* Custom Scrollbar for Luxury Desktop Experience */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-charcoal);
+}
+
+/* Luxury Transitions & Micro-Interactions */
+.transition-luxury {
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-img-scale img {
+  transform: scale(1);
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hover-img-scale:hover img {
+  transform: scale(1.08);
+}
+
+/* Interactive Overlay Transitions */
+.overlay-fade {
+  background-color: rgba(28, 28, 28, 0);
+  transition: background-color 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hover-img-scale:hover .overlay-fade {
+  background-color: rgba(28, 28, 28, 0.25);
+}
+
+/* Premium Reveal Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 1.2s cubic-bezier(0.15, 0.85, 0.35, 1) forwards;
+}
+
+.delay-100 { animation-delay: 100s; }
+.delay-200 { animation-delay: 200s; }
+.delay-300 { animation-delay: 300s; }
+
+/* Cinematic Grid Adjustments */
+.hero-clip {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Custom Soft Glow */
+.glow-champagne {
+  box-shadow: 0 0 40px rgba(222, 202, 190, 0.25);
+}
+
+/* Bottom Border Premium Accent */
+.nav-link-underline {
+  position: relative;
+}
+.nav-link-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-gold);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.nav-link-underline:hover::after,
+.nav-link-underline.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Horizontal Scrolling Gallery Hide Scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Product Detail Magnolia Zoom Frame */
+.zoom-frame {
+  overflow: hidden;
+  position: relative;
+  cursor: zoom-in;
+}
+.zoom-frame img {
+  transform-origin: center center;
+  transition: transform 0.1s ease-out;
+}
+
+/* Interactive Custom Inputs */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--color-gold) !important;
+  box-shadow: 0 0 0 1px rgba(197, 168, 128, 0.3);
+}
+
+/* Toast Notification Styles */
+#toast-container {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.toast-body {
+  background-color: #1C1C1C;
+  color: #FAF7F2;
+  padding: 1rem 1.5rem;
+  border-left: 3px solid #C5A880;
+  font-size: 0.875rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  animation: toastIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.toast-out {
+  animation: toastOut 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+
+@keyframes toastOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}

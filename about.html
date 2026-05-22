@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE HERITAGE STORY - Maison Auraé Haute Couture</title>
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              luxury: {
+                cream: '#fdfbf7',
+                beige: '#f5f0eb',
+                ivory: '#FAF9F6',
+                nude: '#eae0d5',
+                champagne: '#e3d5ca',
+                gold: '#c5a880',
+                charcoal: '#1c1c1c',
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Montserrat"', '"Inter"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet Overlay -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.294.0"></script>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#1C1C1C] min-h-screen flex flex-col antialiased selection:bg-[#C5A880] selection:text-white">
+    
+    <!-- Unified global header placeholder -->
+    <div id="global-header"></div>
+
+    <!-- MAIN ABOUT BODY -->
+    <main class="flex-grow">
+      
+      <!-- HERO LANDSCAPE -->
+      <section class="relative h-[55vh] w-full bg-stone-900 overflow-hidden flex items-center justify-center">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1600" alt="Atelier drafting table linen" class="absolute inset-0 w-full h-full object-cover opacity-60" onerror="handleImageError(this)" loading="eager" referrerpolicy="no-referrer">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#FAF7F2] via-transparent to-black/35"></div>
+        <div class="relative z-10 max-w-4xl text-center text-[#FAF7F2] px-6 animate-fade-in-up">
+          <span class="text-[10px] sm:text-xs font-mono tracking-[0.45em] text-[#C5A880] uppercase mb-3 block">ATELIER MANIFESTO</span>
+          <h1 class="font-serif-luxury text-4xl sm:text-5xl md:text-6xl tracking-widest font-light uppercase">THE SUSTAINED LUXURY CHRONICLES</h1>
+          <p class="text-[10px] sm:text-xs tracking-[0.2em] font-light text-stone-300 uppercase mt-4">ESTABLISHED IN PARIS & FLORENCE • DESIGNED FOR THE AGES</p>
+        </div>
+      </section>
+
+      <!-- BRAND QUOTE MANIFESTO -->
+      <section class="py-24 max-w-4xl mx-auto px-6 text-center">
+        <p class="font-serif-luxury text-2xl sm:text-3.5xl italic font-normal text-stone-800 leading-normal mb-8">
+          "We reject the fleeting tempo of fashion cycles. Maison Auraé is an active pledge to physical permanence. When fabrics are premium and stitching is meticulous, clothes aren't disposable; they are cherished companions for a lifetime."
+        </p>
+        <div class="w-16 h-px bg-[#C5A880] mx-auto mb-6"></div>
+        <span class="text-[10px] font-mono tracking-[0.3em] font-semibold text-[#1C1C1C] block uppercase">VALERIE DUPONT • FOUNDER & CREATIVE DIRECTOR</span>
+      </section>
+
+      <!-- HERITAGE COLUMNS -->
+      <section class="py-20 bg-[#F4EFE6]/35 border-y border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+            
+            <!-- IMAGE LEFT -->
+            <div class="aspect-[4/5] bg-stone-100 overflow-hidden shadow-xl hover-img-scale">
+              <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?q=80&w=800" alt="Folded classic cashmere sweaters" class="w-full h-full object-cover" onerror="handleImageError(this)" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+
+            <!-- SPECS RIGHT -->
+            <div class="flex flex-col justify-center">
+              <span class="text-[10px] font-mono tracking-[0.3em] text-[#C5A880] uppercase mb-2 block">01 / HISTORIC ATELIER ORIGINS</span>
+              <h2 class="font-serif-luxury text-3xl sm:text-4.5xl uppercase text-stone-900 leading-tight mb-6">TAILORED ON THE ARNO BANK</h2>
+              <p class="text-[13px] font-light text-stone-600 tracking-wide leading-relaxed mb-6">
+                Founded initially as a private boutique workshop in Florence, Maison Auraé was built on high-quality standards. Every design blueprint starts with pure, premium yarn or Belgian flax linen to maximize breathability, drape, and visual warmth.
+              </p>
+              <p class="text-[13px] font-light text-stone-600 tracking-wide leading-relaxed mb-8">
+                Today, our global team works symmetrically between Paris and Italy, preserving medieval needlework methods alongside clean, modern structural cuts for an exquisite, uncluttered visual appeal.
+              </p>
+              <div>
+                <a href="shop.html" class="bg-[#1C1C1C] text-white py-3.5 px-8 text-xs tracking-widest font-semibold uppercase hover:bg-[#C5A880] transition-colors shadow">SHOP THE HERITAGE LINE</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ARTISANAL DETAILS BENTO PANELS -->
+      <section class="py-24 max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="text-center mb-16">
+          <span class="text-[10px] font-mono tracking-[0.3em] text-[#C5A880] uppercase block mb-1">CRAFT CONSCIOUSNESS</span>
+          <h2 class="font-serif-luxury text-3xl sm:text-4xl text-stone-950 uppercase leading-none">OUR THREE ATELIER PILLARS</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Pillar 1 -->
+          <div class="bg-white border border-[#DECABE]/30 p-8 flex flex-col items-center text-center">
+            <div class="w-12 h-12 bg-[#FAF7F2] text-[#C5A880] flex items-center justify-center rounded-full mb-6">
+              <i data-lucide="leaf" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif-luxury text-xl sm:text-2xl uppercase tracking-wider text-[#1C1C1C] mb-4">Ethical Organic Linen</h3>
+            <p class="text-xs font-light text-stone-500 tracking-wide leading-relaxed">
+              Meticulously harvested Belgian organic flax, using high eco-efficiency and minimal mechanical irritation on delicate yarn structures. No volatile chemical bleaching treatments.
+            </p>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="bg-white border border-[#DECABE]/30 p-8 flex flex-col items-center text-center">
+            <div class="w-12 h-12 bg-[#FAF7F2] text-[#C5A880] flex items-center justify-center rounded-full mb-6">
+              <i data-lucide="scissors" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif-luxury text-xl sm:text-2xl uppercase tracking-wider text-[#1C1C1C] mb-4">Bespoke Millimeter Cuts</h3>
+            <p class="text-xs font-light text-stone-500 tracking-wide leading-relaxed">
+              Our tailoring uses double-locking seams to withstand active movements. Every coat, trousers, and shirt displays seamless structural patterns.
+            </p>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="bg-white border border-[#DECABE]/30 p-8 flex flex-col items-center text-center">
+            <div class="w-12 h-12 bg-[#FAF7F2] text-[#C5A880] flex items-center justify-center rounded-full mb-6">
+              <i data-lucide="archive" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif-luxury text-xl sm:text-2xl uppercase tracking-wider text-[#1C1C1C] mb-4">100% Circular Ecosystem</h3>
+            <p class="text-xs font-light text-stone-500 tracking-wide leading-relaxed">
+              We pack and secure shipments in complimentary, renewable solid wood containers. Everything we build is structured to degrade beautifully or undergo fiber recycling.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Unified global footer placeholder -->
+    <div id="global-footer"></div>
+
+    <!-- Core interactive javascript engine -->
+    <script src="script.js" defer></script>
+  </body>
+</html>

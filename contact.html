@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CONTACT CONCIERGE - Maison Auraé Haute Couture</title>
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              luxury: {
+                cream: '#fdfbf7',
+                beige: '#f5f0eb',
+                ivory: '#FAF9F6',
+                nude: '#eae0d5',
+                champagne: '#e3d5ca',
+                gold: '#c5a880',
+                charcoal: '#1c1c1c',
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Montserrat"', '"Inter"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet Overlay -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.294.0"></script>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#1C1C1C] min-h-screen flex flex-col antialiased selection:bg-[#C5A880] selection:text-white">
+    
+    <!-- Unified global header placeholder -->
+    <div id="global-header"></div>
+
+    <!-- MAIN CONTACT BODY CONTENT -->
+    <main class="flex-grow py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        
+        <!-- BREADCRUMB HOOK BACK -->
+        <div class="flex items-center gap-4 mb-12 pb-6 border-b border-stone-200">
+          <a href="index.html" class="inline-flex items-center gap-2 text-[10px] tracking-widest text-[#C5A880] hover:text-[#1C1C1C] uppercase transition-colors font-medium">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> TO MAIN HOMEPAGE
+          </a>
+          <span class="text-stone-300">|</span>
+          <span class="text-[10px] tracking-widest text-stone-400 uppercase font-mono">CONCIERGE SERVICES PROTOCOL</span>
+        </div>
+
+        <div class="text-center mb-16">
+          <span class="text-[10px] font-mono tracking-[0.3em] text-[#C5A880] uppercase block mb-1">ATELIER CONCIERGE HELPMELD</span>
+          <h1 class="font-serif-luxury text-3xl sm:text-4.5xl uppercase text-stone-950">Connect with the Maison</h1>
+          <p class="text-[10px] tracking-widest text-stone-400 uppercase mt-2">Book private styling previews or enquire on active shipment coordinates.</p>
+        </div>
+
+        <!-- MAIN SPLIT LAYOUT -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          
+          <!-- LEFT INQUIRY DISPATCH FORM (7/12) -->
+          <div class="lg:col-span-7 bg-white p-6 sm:p-8 border border-stone-200/60 shadow-xs">
+            <h2 class="font-serif-luxury text-xl sm:text-2xl text-stone-900 uppercase tracking-widest pb-2 border-b border-stone-150 mb-6">Dispatch Notes Envelope</h2>
+            
+            <form id="boutique-contact-form" class="space-y-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">YOUR FULL NAME *</label>
+                  <input type="text" required placeholder="Lord/Lady Name" class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">YOUR CLUB EMAIL *</label>
+                  <input type="email" required placeholder="E.g. member@email.com" class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider rounded-none focus:outline-none">
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">SELECT ATELIER TOPIC SERVICE *</label>
+                <select required class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none cursor-pointer">
+                  <option value="fitting">Private Flagship Boutique Appointment Booking</option>
+                  <option value="tracking">Auditing Active Couture Shipment Order</option>
+                  <option value="bespoke">Bespoke Hemline Width Adjustments Care</option>
+                  <option value="press">Maison Pressroom Inquiry</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">YOUR NOTES MESSAGE *</label>
+                <textarea required rows="6" placeholder="Write details here, your advisors are listening..." class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider rounded-none focus:outline-none uppercase font-light leading-relaxed"></textarea>
+              </div>
+
+              <button type="submit" class="w-full bg-[#1C1C1C] hover:bg-black text-[#FAF7F2] h-14 tracking-widest text-xs font-semibold uppercase transition-colors shadow-md">
+                SEND NOTES ENVELOPE
+              </button>
+            </form>
+          </div>
+
+          <!-- RIGHT PHYSICAL BOUTIQUE ADDRESS CARD PANELS (5/12) -->
+          <div class="lg:col-span-5 flex flex-col gap-8">
+            
+            <!-- Flagship 1 -->
+            <div class="bg-[#F4EFE6]/30 border border-[#DECABE]/30 p-6 flex flex-col gap-4">
+              <span class="text-[9px] font-mono tracking-[0.22em] text-[#C5A880] uppercase">HAUTE FLAGSHIP I — MILAN</span>
+              <h3 class="font-serif-luxury text-xl sm:text-2xl uppercase text-[#1C1C1C] leading-none mb-1">Maison Auraé Milan</h3>
+              
+              <div class="text-xs text-stone-600 font-light space-y-2 leading-relaxed uppercase">
+                <p>Via Monte Napoleone, 12, 20121 Milano, Italy</p>
+                <div class="flex gap-2 items-center text-stone-500 text-[10px] font-mono">
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                  <span>+39 02 8829 4110 (VIP concierge Line)</span>
+                </div>
+                <div class="flex gap-2 items-start text-stone-550 text-[10px] font-mono">
+                  <i data-lucide="clock" class="w-3.5 h-3.5 text-[#C5A880] flex-shrink-0 mt-0.5"></i>
+                  <span>Mon - Sat: 10:00 AM - 7:00 PM <br>Sun: Private Viewings Only</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Flagship 2 -->
+            <div class="bg-[#F4EFE6]/30 border border-[#DECABE]/30 p-6 flex flex-col gap-4">
+              <span class="text-[9px] font-mono tracking-[0.22em] text-[#C5A880] uppercase">HAUTE FLAGSHIP II — PARIS</span>
+              <h3 class="font-serif-luxury text-xl sm:text-2xl uppercase text-[#1C1C1C] leading-none mb-1">Maison Auraé Paris</h3>
+              
+              <div class="text-xs text-stone-600 font-light space-y-2 leading-relaxed uppercase">
+                <p>Rue du Faubourg Saint-Honoré, 75008 Paris, France</p>
+                <div class="flex gap-2 items-center text-stone-500 text-[10px] font-mono">
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-[#C5A880]"></i>
+                  <span>+33 1 4268 5302 (VIP concierge Line)</span>
+                </div>
+                <div class="flex gap-2 items-start text-stone-550 text-[10px] font-mono">
+                  <i data-lucide="clock" class="w-3.5 h-3.5 text-[#C5A880] flex-shrink-0 mt-0.5"></i>
+                  <span>Mon - Sat: 10:00 AM - 7:00 PM <br>Sun: Private Atelier Bookings Only</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SECURE DIGITAL EMBEDDED MAP STYLISTICS GRID -->
+            <div class="aspect-video w-full border border-[#DECABE]/25 overflow-hidden bg-stone-100 relative group">
+              <!-- Grid landscape representation matching high-end look -->
+              <div class="absolute inset-0 bg-[#FAF7F2] flex items-center justify-center p-6 text-center">
+                <div class="flex flex-col items-center gap-2 animate-pulse">
+                  <i data-lucide="map-pin" class="w-6 h-6 text-red-500"></i>
+                  <span class="text-[9px] font-mono tracking-[0.2em] text-stone-800 uppercase">Interactive Satellite Blueprint Locked</span>
+                  <span class="text-[8px] text-stone-400 capitalize">Coordinates focused on Monte Napoleone flagship</span>
+                </div>
+              </div>
+              <div class="absolute inset-0 bg-[#C5A880]/10 mix-blend-multiply"></div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Unified global footer placeholder -->
+    <div id="global-footer"></div>
+
+    <!-- Core interactive javascript engine -->
+    <script src="script.js" defer></script>
+  </body>
+</html>

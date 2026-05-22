@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIGN IN - Maison Auraé Haute Couture</title>
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              luxury: {
+                cream: '#fdfbf7',
+                beige: '#f5f0eb',
+                ivory: '#FAF9F6',
+                nude: '#eae0d5',
+                champagne: '#e3d5ca',
+                gold: '#c5a880',
+                charcoal: '#1c1c1c',
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Montserrat"', '"Inter"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet Overlay -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.294.0"></script>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#1C1C1C] min-h-screen flex flex-col antialiased selection:bg-[#C5A880] selection:text-white">
+    
+    <!-- Unified global header placeholder -->
+    <div id="global-header"></div>
+
+    <!-- MAIN LOGIN BODY CONTENT -->
+    <main class="flex-grow py-20 flex items-center justify-center px-4">
+      <div class="max-w-md w-full bg-white border border-[#DECABE]/35 p-8 sm:p-10 shadow-sm animate-fade-in-up">
+        
+        <div class="text-center mb-8">
+          <span class="text-[9px] font-mono tracking-[0.3em] text-[#C5A880] uppercase block mb-1.5">L'AURAÉ SOCIETY SIGN IN</span>
+          <h1 class="font-serif-luxury text-3xl uppercase tracking-widest text-[#1C1C1C] leading-none">CLUB ONBOARDING</h1>
+          <p class="text-[10px] tracking-widest text-stone-400 uppercase mt-2">Access customizable sizing guidelines and seasonal private capsule lines.</p>
+        </div>
+
+        <form id="club-login-form" class="space-y-5">
+          <div class="flex flex-col gap-1.5">
+            <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">COUTURE EMAIL ADDRESS *</label>
+            <input type="email" id="login-email" required placeholder="E.g. member@aurae.me" class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3.5 text-xs tracking-wider rounded-none focus:outline-none">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="flex justify-between items-baseline">
+              <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">SECURITY PASSWORD *</label>
+              <a href="#" class="text-[8px] text-stone-400 tracking-wider hover:underline uppercase">RECALL KEY</a>
+            </div>
+            <input type="password" id="login-pass" required placeholder="•••••••••••••••••" class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3.5 text-xs tracking-wider rounded-none focus:outline-none text-center">
+          </div>
+
+          <button type="submit" class="w-full bg-[#1C1C1C] hover:bg-black text-[#FAF7F2] h-14 tracking-widest text-xs font-semibold uppercase transition-colors shadow-md mt-2">
+            SECURE ACCESS KEY SIGN IN
+          </button>
+        </form>
+
+        <div class="mt-8 pt-6 border-t border-stone-150 text-center">
+          <p class="text-[10px] tracking-widest text-stone-500 uppercase">
+            NOT REGISTERED ON THE SOCIETY?
+            <a href="register.html" class="text-amber-900 font-bold hover:underline ml-1 uppercase">JOIN THE COUTURE CLUB</a>
+          </p>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Unified global footer placeholder -->
+    <div id="global-footer"></div>
+
+    <!-- Core interactive javascript engine -->
+    <script src="script.js" defer></script>
+  </body>
+</html>

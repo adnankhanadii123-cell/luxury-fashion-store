@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SECURE PRIORITY CHECKOUT - Maison Auraé Haute Couture</title>
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              luxury: {
+                cream: '#fdfbf7',
+                beige: '#f5f0eb',
+                ivory: '#FAF9F6',
+                nude: '#eae0d5',
+                champagne: '#e3d5ca',
+                gold: '#c5a880',
+                charcoal: '#1c1c1c',
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Montserrat"', '"Inter"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet Overlay -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.294.0"></script>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#1C1C1C] min-h-screen flex flex-col antialiased selection:bg-[#C5A880] selection:text-white">
+    
+    <!-- Unified global header placeholder -->
+    <div id="global-header"></div>
+
+    <!-- MAIN CHECKOUT BODY CONTENT -->
+    <main class="flex-grow py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        
+        <!-- BREADCRUMB HEADER / ACTIONS BACK -->
+        <div class="flex items-center gap-4 mb-12 pb-6 border-b border-stone-200">
+          <a href="cart.html" class="inline-flex items-center gap-2 text-[10px] tracking-widest text-[#C5A880] hover:text-[#1C1C1C] uppercase transition-colors font-medium">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> TO SHOPPING BAG
+          </a>
+          <span class="text-stone-300">|</span>
+          <span class="text-[10px] tracking-widest text-stone-400 uppercase font-mono">ENCRYPTED ATELIER TERMINAL</span>
+        </div>
+
+        <!-- SPLIT CHECKOUT GRID -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          
+          <!-- LEFT SHIPMENT DETAILS & SECURE PAY - FORM (8/12) -->
+          <form id="checkout-address-payment-form" class="lg:col-span-7 flex flex-col gap-10">
+            
+            <!-- SECTION 1: SHIPPING COORDINATES -->
+            <div class="bg-white p-6 sm:p-8 border border-stone-200/60 shadow-xs">
+              <h2 class="font-serif-luxury text-xl sm:text-2xl text-[#1C1C1C] uppercase tracking-wider mb-6 pb-2 border-b border-stone-150">01 / Priority Delivery Coordinates</h2>
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-1.5 sm:col-span-2">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">CUSTOMER COUTURE FULL NAME *</label>
+                  <input type="text" id="shipping-fullname-field" required placeholder="E.g. Lord Adnan Khan" class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none">
+                </div>
+
+                <div class="flex flex-col gap-1.5 sm:col-span-2">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">CUSTOMER CLUB EMAIL *</label>
+                  <input type="email" id="shipping-email-field" required placeholder="Email coordinates for tracking logs..." class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider rounded-none focus:outline-none">
+                </div>
+
+                <div class="flex flex-col gap-1.5 sm:col-span-2">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">DELIVERY STREET ADRESSE *</label>
+                  <input type="text" id="shipping-address-field" required placeholder="Flat, house no, street road..." class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none">
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">CITY *</label>
+                  <input type="text" required placeholder="E.g. Paris" class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none">
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">ZIP / POSTAL CODE *</label>
+                  <input type="text" required placeholder="E.g. 75001" class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none">
+                </div>
+
+                <div class="flex flex-col gap-1.5 sm:col-span-2">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">COUNTRY STATE *</label>
+                  <select required class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none cursor-pointer">
+                    <option value="FR">France</option>
+                    <option value="IT">Italy</option>
+                    <option value="US">United States</option>
+                    <option value="GB">United Kingdom</option>
+                    <option value="JP">Japan</option>
+                    <option value="AE">United Arab Emirates</option>
+                    <option value="CH">Switzerland</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- SECTION 2: SECURE BANK CARD DETAILS -->
+            <div class="bg-white p-6 sm:p-8 border border-stone-200/60 shadow-xs flex flex-col gap-6">
+              <h2 class="font-serif-luxury text-xl sm:text-2xl text-[#1C1C1C] uppercase tracking-wider pb-2 border-b border-stone-150">02 / Secured Payment Authority</h2>
+              
+              <!-- VISUAL CREDENTIALS CREDIT CARD MOCKUP -->
+              <div class="w-full h-44 bg-gradient-to-tr from-[#1C1C1C] to-stone-800 text-[#FAF7F2] p-6 relative rounded-none flex flex-col justify-between overflow-hidden shadow-lg border border-[#DECABE]/20 glow-champagne">
+                <div class="absolute -right-4 -bottom-4 w-40 h-40 bg-[#C5A880]/10 rounded-full blur-2xl"></div>
+                <div class="flex justify-between items-start">
+                  <div class="flex flex-col">
+                    <span class="text-[8px] tracking-[0.3em] text-[#C5A880] uppercase">Maison Auraé</span>
+                    <span class="text-[6px] tracking-[0.5em] text-[#C5A880]/60 uppercase">Haute Couture Club Card</span>
+                  </div>
+                  <i data-lucide="shield-alert" class="w-6 h-6 text-[#C5A880] stroke-[1.2]"></i>
+                </div>
+                
+                <div class="my-3 flex flex-col">
+                  <!-- visual mockup digits gets synchronized -->
+                  <span id="virtual-card-digits" class="font-mono text-base tracking-[0.18em]">•••• •••• •••• ••••</span>
+                </div>
+
+                <div class="flex justify-between items-end text-[9px] tracking-widest font-light uppercase">
+                  <div>
+                    <span class="text-stone-500 block text-[6px] font-mono mb-0.5">OWNER MEMBER NAME</span>
+                    <span id="virtual-card-name-label" class="font-medium text-[10px]">ORGANIC CLIENT</span>
+                  </div>
+                  <div class="text-right">
+                    <span class="text-stone-500 block text-[6px] font-mono mb-0.5">EXPIRES</span>
+                    <span>12 / 29</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- INPUT FORM PAY -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="flex flex-col gap-1.5 sm:col-span-3">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">NAME AS STYLED ON CARD *</label>
+                  <input type="text" id="billing-card-name-input" required placeholder="Owner name styled..." class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none">
+                </div>
+
+                <div class="flex flex-col gap-1.5 sm:col-span-3">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">SECURED PAYMENT CARD DIGITS *</label>
+                  <input type="text" id="billing-card-number-input" required placeholder="E.g. 4111 2222 3333 4444" class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider rounded-none focus:outline-none">
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">EXP. MONTH *</label>
+                  <select required class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none cursor-pointer">
+                    <option value="01">01 Jan</option>
+                    <option value="05">05 May</option>
+                    <option value="12" selected>12 Dec</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">EXP. YEAR *</label>
+                  <select required class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider uppercase rounded-none focus:outline-none cursor-pointer">
+                    <option value="26">2026</option>
+                    <option value="28">2028</option>
+                    <option value="29" selected>2029</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] font-mono tracking-widest text-stone-500 uppercase font-semibold">SECURITY CVV *</label>
+                  <input type="password" required maxlength="4" placeholder="•••" class="border border-stone-200 bg-[#FAF7F2]/50 px-4 py-3 text-xs tracking-wider rounded-none focus:outline-none text-center">
+                </div>
+              </div>
+            </div>
+
+            <!-- PAYMENT FORM ACTIONS BUTTON -->
+            <button type="submit" class="w-full bg-[#1C1C1C] hover:bg-black text-white h-16 tracking-[0.25em] text-xs font-semibold uppercase transition-all duration-300 shadow-md flex items-center justify-center gap-2">
+              <i data-lucide="lock" class="w-4 h-4 text-[#C5A880]"></i>
+              <span class="translate-y-[0.5px]">AUTHORIZE COUTURE SPECIFICATIONS PAYMENT</span>
+            </button>
+
+          </form>
+
+          <!-- RIGHT SIDE ORDER SUMMARIES PANE (4/12) -->
+          <div class="lg:col-span-5 bg-white border border-[#DECABE]/30 p-6 sm:p-8 shadow-sm flex flex-col gap-6" id="checkout-summary-box">
+            <!-- Dynamically populated from script.js initCheckoutPage() -->
+          </div>
+
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Unified global footer placeholder -->
+    <div id="global-footer"></div>
+
+    <!-- Core interactive javascript engine -->
+    <script src="script.js" defer></script>
+  </body>
+</html>

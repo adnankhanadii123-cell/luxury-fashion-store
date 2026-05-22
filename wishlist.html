@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MY WISHLIST - Maison Auraé Haute Couture</title>
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              luxury: {
+                cream: '#fdfbf7',
+                beige: '#f5f0eb',
+                ivory: '#FAF9F6',
+                nude: '#eae0d5',
+                champagne: '#e3d5ca',
+                gold: '#c5a880',
+                charcoal: '#1c1c1c',
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Montserrat"', '"Inter"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet Overlay -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.294.0"></script>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#1C1C1C] min-h-screen flex flex-col antialiased selection:bg-[#C5A880] selection:text-white">
+    
+    <!-- Unified global header placeholder -->
+    <div id="global-header"></div>
+
+    <!-- MAIN WISHLIST BODY CONTENT -->
+    <main class="flex-grow py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        
+        <!-- BREADCRUMB BORDER BACK BUTTONS -->
+        <div class="flex items-center gap-4 mb-12 pb-6 border-b border-stone-200">
+          <a href="shop.html" class="inline-flex items-center gap-2 text-[10px] tracking-widest text-[#C5A880] hover:text-[#1C1C1C] uppercase transition-colors font-medium">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> BACK TO SHOP
+          </a>
+          <span class="text-stone-300">|</span>
+          <span class="text-[10px] tracking-widest text-stone-400 uppercase font-mono">SAVED ATELIER ITEM CURATIONS</span>
+        </div>
+
+        <div class="text-center mb-16">
+          <span class="text-[10px] font-mono tracking-[0.3em] text-[#C5A880] uppercase block mb-1">PERSONAL COUTURE CATALOGUE</span>
+          <h1 class="font-serif-luxury text-3xl sm:text-4.5xl uppercase text-stone-950">My Saved Favorites</h1>
+          <p class="text-[10px] tracking-widest text-stone-400 uppercase mt-2">Relocate saved couture styling designs back into active priorities bag.</p>
+        </div>
+
+        <!-- WISHLIST ITEMS GRID -->
+        <div>
+          <div id="wishlist-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-6">
+            <!-- Dynamically populated card items in script.js by initWishlistPage() -->
+          </div>
+
+          <!-- WISHLIST FALLBACK BLANK EMPTY CARD -->
+          <div id="wishlist-fallback-empty" class="hidden flex flex-col items-center justify-center text-center py-20 gap-4">
+            <div class="w-16 h-16 bg-white border border-[#DECABE]/25 rounded-full flex items-center justify-center text-stone-400 mb-2">
+              <i data-lucide="heart" class="w-7 h-7 stroke-[1.1]"></i>
+            </div>
+            <h2 class="font-serif-luxury text-2xl italic text-stone-500">Your boutique favorites list is empty</h2>
+            <a href="shop.html" class="bg-[#1C1C1C] hover:bg-black text-white text-xs tracking-widest px-8 py-3.5 font-bold uppercase shadow-md transition-colors mt-4 block">BROWSE RECENT CURATE LINES</a>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Unified global footer placeholder -->
+    <div id="global-footer"></div>
+
+    <!-- Core interactive javascript engine -->
+    <script src="script.js" defer></script>
+  </body>
+</html>

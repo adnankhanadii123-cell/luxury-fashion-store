@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHOPPING BAG - Maison Auraé Haute Couture</title>
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              luxury: {
+                cream: '#fdfbf7',
+                beige: '#f5f0eb',
+                ivory: '#FAF9F6',
+                nude: '#eae0d5',
+                champagne: '#e3d5ca',
+                gold: '#c5a880',
+                charcoal: '#1c1c1c',
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Montserrat"', '"Inter"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet Overlay -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.294.0"></script>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#1C1C1C] min-h-screen flex flex-col antialiased selection:bg-[#C5A880] selection:text-white">
+    
+    <!-- Unified global header placeholder -->
+    <div id="global-header"></div>
+
+    <!-- MAIN CART BODY CONTENT -->
+    <main class="flex-grow py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        
+        <!-- BREADCRUMB / HEADER -->
+        <div class="flex items-center gap-4 mb-12 pb-6 border-b border-stone-200">
+          <a href="shop.html" class="inline-flex items-center gap-2 text-[10px] tracking-widest text-[#C5A880] hover:text-[#1C1C1C] uppercase transition-colors font-medium">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> TO SHOP GALLERY
+          </a>
+          <span class="text-stone-300">|</span>
+          <span class="text-[10px] tracking-widest text-stone-400 uppercase font-mono">SHOPPING BAG AUDITING BOARD</span>
+        </div>
+
+        <!-- TWO PANELS CART VIEWS -->
+        <div>
+          <!-- CASE 1: BAG HAS GARMENTS -->
+          <div id="cart-full-view" class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            
+            <!-- LEFT LIST ITEMS TABLE -->
+            <div class="lg:col-span-8 overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-stone-200 text-[10px] tracking-[0.2em] uppercase text-stone-400 font-semibold pb-4">
+                    <th class="pb-4 font-normal">Luxury Garments</th>
+                    <th class="pb-4 px-4 hidden sm:table-cell font-normal">Atelier Unit Price</th>
+                    <th class="pb-4 px-4 font-normal">Quantity</th>
+                    <th class="pb-4 pl-4 text-right font-normal">Subtotal Amount</th>
+                  </tr>
+                </thead>
+                <tbody id="cart-table-body" class="divide-y divide-stone-100">
+                  <!-- Dynamically populated rows in script.js by initCartPage() -->
+                </tbody>
+              </table>
+
+              <!-- Complimentary note USP badge -->
+              <div class="mt-8 bg-[#F4EFE6]/30 border border-[#DECABE]/20 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                <div class="flex gap-4 items-start">
+                  <i data-lucide="sparkles" class="w-5 h-5 text-[#C5A880] flex-shrink-0 mt-0.5"></i>
+                  <div class="text-xs">
+                    <h4 class="font-serif-luxury text-base text-[#1C1C1C] uppercase font-semibold">Complimentary bespoke fittings care</h4>
+                    <p class="text-stone-500 font-light tracking-wide leading-relaxed">Maison Auraé features a complimentary custom hemline length adjustments service coordinates. Reach Concierge support after authorization is complete.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT TOTALS BOARD -->
+            <div class="lg:col-span-4 bg-white border border-[#DECABE]/30 p-8 shadow-sm" id="order-summary-box">
+              <!-- Dynamically populated summary calculations -->
+            </div>
+
+          </div>
+
+          <!-- CASE 2: EMPTY BAG PLACEHOLDER -->
+          <div id="cart-empty-view" class="hidden flex flex-col items-center justify-center text-center py-24 gap-4 animate-fade-in-up">
+            <div class="w-16 h-16 bg-white border border-[#DECABE]/25 rounded-full flex items-center justify-center text-[#C5A880] mb-2 shadow-sm">
+              <i data-lucide="shopping-bag" class="w-7 h-7 stroke-[1.1]"></i>
+            </div>
+            <h2 class="font-serif-luxury text-3xl italic text-stone-500 max-w-md">Your couture boutique bag is empty</h2>
+            <p class="text-[11px] text-stone-400 uppercase tracking-widest max-w-sm leading-relaxed mb-6">Create your signature silhouette with linen trousers, cashmeres and jackets in our main boutique catalog.</p>
+            <a href="shop.html" class="bg-[#1C1C1C] hover:bg-black text-white text-xs tracking-[0.2em] px-8 py-4 font-semibold uppercase shadow-md transition-all">VIEW RECENT ARRIVALS</a>
+          </div>
+
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Unified global footer placeholder -->
+    <div id="global-footer"></div>
+
+    <!-- Core interactive javascript engine -->
+    <script src="script.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Maison Auraé - Luxury Online Fashion Store",
+  "description": "A premium, fully responsive, multi-page luxury online clothing boutique for the fictional fashion house Maison Auraé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

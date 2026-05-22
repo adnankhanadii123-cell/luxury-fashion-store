@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE COLLECTIONS - Maison Auraé Haute Couture</title>
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              luxury: {
+                cream: '#fdfbf7',
+                beige: '#f5f0eb',
+                ivory: '#FAF9F6',
+                nude: '#eae0d5',
+                champagne: '#e3d5ca',
+                gold: '#c5a880',
+                charcoal: '#1c1c1c',
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Montserrat"', '"Inter"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet Overlay -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.294.0"></script>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#1C1C1C] min-h-screen flex flex-col antialiased selection:bg-[#C5A880] selection:text-white">
+    
+    <!-- Unified global header placeholder -->
+    <div id="global-header"></div>
+
+    <!-- MAIN SHOP BODY -->
+    <main class="flex-grow py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        
+        <!-- TOP BREADCRUMB & BACK BUTTON -->
+        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-10 pb-6 border-b border-stone-200">
+          <div class="flex items-center gap-4">
+            <a href="index.html" class="inline-flex items-center gap-2 text-[10px] tracking-widest text-[#C5A880] hover:text-[#1C1C1C] uppercase transition-colors">
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> TO HOMEPAGE BOARD
+            </a>
+            <span class="text-stone-300">|</span>
+            <span class="text-[10px] tracking-widest text-stone-400 uppercase font-mono">COLLECTION INDEX</span>
+          </div>
+          <div>
+            <h1 class="font-serif-luxury text-2xl uppercase tracking-widest text-stone-900 leading-none">THE CATALOGUE</h1>
+          </div>
+        </div>
+
+        <!-- SEARCH FILTERS SUBBAND PANEL -->
+        <div class="bg-[#F4EFE6]/50 p-6 border border-[#DECABE]/30 mb-12 flex flex-col lg:flex-row justify-between items-stretch lg:items-center gap-6">
+          
+          <!-- Local input search -->
+          <div class="relative flex-1">
+            <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+            <input type="text" id="shop-local-search" placeholder="Search curated outfits..." class="w-full bg-white border border-stone-200 pl-11 pr-4 py-3 text-xs uppercase tracking-wider rounded-none focus:outline-none">
+          </div>
+
+          <!-- Filters panel selections -->
+          <div class="flex flex-wrap sm:flex-nowrap gap-4">
+            
+            <!-- Size Selection -->
+            <div class="w-full sm:w-44">
+              <select id="size-filter-select" class="w-full bg-white border border-stone-200 px-4 py-3 text-xs uppercase tracking-wider rounded-none cursor-pointer focus:outline-none">
+                <option value="All">Atelier Size (All)</option>
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+              </select>
+            </div>
+
+            <!-- Price & Popularity sorting -->
+            <div class="w-full sm:w-48">
+              <select id="sort-select" class="w-full bg-white border border-stone-200 px-4 py-3 text-xs uppercase tracking-wider rounded-none cursor-pointer focus:outline-none">
+                <option value="popular">Popularity Rank</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="newest">Featured New In</option>
+              </select>
+            </div>
+
+            <!-- Clear button -->
+            <button onclick="resetShopFilters()" class="px-5 py-3 border border-stone-300 hover:border-black text-[10px] tracking-widest uppercase font-semibold transition-colors focus:outline-none">
+              RESET
+            </button>
+          </div>
+        </div>
+
+        <!-- CATEGORIES TABS ROW -->
+        <div class="mb-12 border-b border-stone-200/60 pb-4 overflow-x-auto no-scrollbar flex flex-nowrap gap-2 sm:gap-4 scroll-smooth">
+          <button data-category="All" class="filter-btn px-5 py-2 border border-transparent text-[11px] tracking-[0.2em] uppercase font-light cursor-pointer whitespace-nowrap transition-colors duration-300">ALL PIECES</button>
+          <button data-category="Outerwear" class="filter-btn px-5 py-2 border border-transparent text-[11px] tracking-[0.2em] uppercase font-light cursor-pointer whitespace-nowrap transition-colors duration-300">OUTERWEAR</button>
+          <button data-category="Dresses" class="filter-btn px-5 py-2 border border-transparent text-[11px] tracking-[0.2em] uppercase font-light cursor-pointer whitespace-nowrap transition-colors duration-300">COUTURE DRESSES</button>
+          <button data-category="Knitwear" class="filter-btn px-5 py-2 border border-transparent text-[11px] tracking-[0.2em] uppercase font-light cursor-pointer whitespace-nowrap transition-colors duration-300">KNITWEAR</button>
+          <button data-category="Tailoring" class="filter-btn px-5 py-2 border border-transparent text-[11px] tracking-[0.2em] uppercase font-light cursor-pointer whitespace-nowrap transition-colors duration-300">TAILORING</button>
+          <button data-category="Accessories" class="filter-btn px-5 py-2 border border-transparent text-[11px] tracking-[0.2em] uppercase font-light cursor-pointer whitespace-nowrap transition-colors duration-300">ACCESSORIES</button>
+          <button data-category="Trousers" class="filter-btn px-5 py-2 border border-transparent text-[11px] tracking-[0.2em] uppercase font-light cursor-pointer whitespace-nowrap transition-colors duration-300">TROUSERS</button>
+          <button data-category="Tops" class="filter-btn px-5 py-2 border border-transparent text-[11px] tracking-[0.2em] uppercase font-light cursor-pointer whitespace-nowrap transition-colors duration-300">TOPS</button>
+          <button data-category="Shoes" class="filter-btn px-5 py-2 border border-transparent text-[11px] tracking-[0.2em] uppercase font-light cursor-pointer whitespace-nowrap transition-colors duration-300">CHIC SHOES</button>
+        </div>
+
+        <!-- PRODUCT MATCH COUNT METADATA -->
+        <div class="flex justify-between items-center mb-8">
+          <span class="text-[9px] font-mono tracking-widest text-stone-500 uppercase" id="filter-summary">0 products found</span>
+          <span class="text-[9px] font-mono tracking-widest text-[#C5A880] uppercase">COMPLIMENTARY SHIPPING & DUTIES ON ALL ITEMS</span>
+        </div>
+
+        <!-- MAIN DYNAMIC PRODUCT GRID -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-6" id="shop-products-grid">
+          <!-- Dynamically populated in script.js renderFilteredProducts() -->
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Unified global footer placeholder -->
+    <div id="global-footer"></div>
+
+    <!-- Core interactive javascript engine -->
+    <script src="script.js" defer></script>
+  </body>
+</html>
